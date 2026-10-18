@@ -1,5 +1,5 @@
-versao=0.9.4
-arquivo=https://github.com/kaiquehenry159-dotcom/2botm-licencas/releases/download/v0.9.4/2BOTM.exe
-sha256=27b6b24728ff7b0e4d447ad1e8ef5383b3b754e851cf63b242ec3bea5d5c89c0
-assinatura=nUOCSCeDlrMOIFvJE/aYVmgq70wvQUzSN+CMsZ4QIFKA0sjAOo07bOOKoqL94AMzDlrZJi12uPgde6fSDElEsQ==
-novidades=Agora o painel mostra quantos dias faltam da sua licença.
+versao=0.9.6
+arquivo=https://github.com/kaiquehenry159-dotcom/2botm-licencas/releases/download/v0.9.6/2BOTM.exe
+sha256=e1a8544e529cb261ab7e5d5304ecb2af501aeb857c674d0e7369ac045d95824d
+assinatura=3EA6Q78cy6FI4nOvTOCVgg6+VkhDWJBB489l1IhMC/FeorbfDkLdtrRKsY0DKCHaVxlfxq90X4sgJJWF87prsA==
+novidades=Novo: otimizacao do Path of Exile 2 (graficos ajustados pelo seu PC e modo jogo)
