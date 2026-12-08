@@ -1,5 +1,5 @@
-versao=0.9.9
-arquivo=https://github.com/kaiquehenry159-dotcom/2botm-licencas/releases/download/v0.9.9/2BOTM.exe
-sha256=0889ca3a97329696b2378b93eacca59ead06c281585a1ccf65ce1af380784c4b
-assinatura=xYftI74KfivYYti4eLcTS18iBZEU3YwhzoJ2iCDRdapgtt630R8/MYM/AxawGq9qBtomK2r6QGslN6aDzgOgkg==
-novidades=Presets de Roblox e Minecraft e aviso de overlays que roubam FPS
+versao=1.0.0
+arquivo=https://github.com/kaiquehenry159-dotcom/2botm-licencas/releases/download/v1.0.0/2BOTM.exe
+sha256=46bc46d07fa45544122788775e2b3502553258c3e11159141ad6cbd7a55f651a
+assinatura=vhiE8SUaDTYi0qyVxlouBotOnJazuEB+luUzJA/TXjQW/GKwZt6I4A8O7GM4nFqty7E2zXumFejl7Rw4YkzAkw==
+novidades=Ajuste de driver AMD e nova tela Internet e ping
