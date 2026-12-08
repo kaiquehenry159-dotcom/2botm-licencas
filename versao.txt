@@ -1,5 +1,5 @@
-versao=0.9.6
-arquivo=https://github.com/kaiquehenry159-dotcom/2botm-licencas/releases/download/v0.9.6/2BOTM.exe
-sha256=e1a8544e529cb261ab7e5d5304ecb2af501aeb857c674d0e7369ac045d95824d
-assinatura=3EA6Q78cy6FI4nOvTOCVgg6+VkhDWJBB489l1IhMC/FeorbfDkLdtrRKsY0DKCHaVxlfxq90X4sgJJWF87prsA==
-novidades=Novo: otimizacao do Path of Exile 2 (graficos ajustados pelo seu PC e modo jogo)
+versao=0.9.9
+arquivo=https://github.com/kaiquehenry159-dotcom/2botm-licencas/releases/download/v0.9.9/2BOTM.exe
+sha256=0889ca3a97329696b2378b93eacca59ead06c281585a1ccf65ce1af380784c4b
+assinatura=xYftI74KfivYYti4eLcTS18iBZEU3YwhzoJ2iCDRdapgtt630R8/MYM/AxawGq9qBtomK2r6QGslN6aDzgOgkg==
+novidades=Presets de Roblox e Minecraft e aviso de overlays que roubam FPS
